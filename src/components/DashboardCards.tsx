@@ -6,7 +6,7 @@ import Avatar from "./Avatar";
 
 const DashboardCards: React.FC = () => {
   return (
-    <div className="w-full max-w-5xl mx-auto p-6 flex gap-2 flex-wrap">
+    <div className="w-full max-w-5xl mx-auto p-6 flex gap-4 flex-wrap">
       
       <div className="relative flex-1 bg-[#EDE7FF] rounded-[26px] p-6 flex flex-col justify-between">
         <h3 className="text-sm font-medium text-slate-800">
